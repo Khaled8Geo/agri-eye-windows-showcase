@@ -1,3 +1,5 @@
+![AGRI-EYE TRIO K](logo-banner.png)
+
 # AGRI-EYE TRIO K — Windows
 
 **Professional Geospatial Agricultural Intelligence Platform**
@@ -59,3 +61,8 @@ experience.
 
 Actively developed (Windows V1.2.1 shown above). This repository presents
 the product overview and screenshots only; source code is not published here.
+
+## Copyright
+
+© 2026 Khaled Albakour / Apamea Studio. All rights reserved. Screenshots
+carry the AGRI-EYE TRIO K watermark; see [COPYRIGHT.md](COPYRIGHT.md).
